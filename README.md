@@ -22,4 +22,6 @@ https://archive.atomixentertainment.org/naruto-land-of-fire-sudoku-2
 
 The folder this was distributed in is named "naruto land of fire sudoku 2", which is where the repository name comes from. There is no sudoku in it — the word appears nowhere in the source, and the world announces itself as ULTIMATE NARUTO GAME.
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
