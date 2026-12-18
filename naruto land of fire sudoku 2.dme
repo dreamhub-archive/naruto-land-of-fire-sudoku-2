@@ -1,0 +1,62 @@
+// DM Environment file for naruto land of fire sudoku 2.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "area control.dm"
+#include "chakra bar.dm"
+#include "chat.dm"
+#include "code.dm"
+#include "daily reset.dm"
+#include "damage number.dm"
+#include "effects.dm"
+#include "exp_baer.dm"
+#include "explosion.dm"
+#include "game stuff.dm"
+#include "gold and exp.dm"
+#include "hp bar.dm"
+#include "hud slots.dm"
+#include "hud.dm"
+#include "kage.dm"
+#include "kaio.dm"
+#include "kaiomouse.dm"
+#include "layers.dm"
+#include "map info.dm"
+#include "maptext outlines.dm"
+#include "missions.dm"
+#include "mouse.dm"
+#include "movekey stuff.dm"
+#include "name overlays.dm"
+#include "plogs.dm"
+#include "projectiles.dm"
+#include "random procs.dm"
+#include "rolling.dm"
+#include "save and load.dm"
+#include "scaling.dm"
+#include "stamina bar.dm"
+#include "stat things.dm"
+#include "ter saving.dm"
+#include "title screen.dm"
+#include "tombstones.dm"
+#include "turf stuff.dm"
+#include "turfs.dm"
+#include "village points.dm"
+#include "weapons.dm"
+#include "skin.dmf"
+#include "map.dmm"
+#include "f_a\keyboard\default.dm"
+#include "f_a\keyboard\keyboard.dm"
+#include "f_a\text\text.dm"
+#include "kaiochao\absolute positions\absolute positions.dm"
+// END_INCLUDE
+
