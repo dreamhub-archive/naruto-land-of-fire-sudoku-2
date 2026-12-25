@@ -18,7 +18,7 @@ Technically it is the most ambitious thing in its weight class here: rather than
 | **Contents** | 39 source files · 1 map · 29 icon sheets |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-land-of-fire-sudoku-2
+https://atomixentertainment.org/naruto-land-of-fire-sudoku-2
 
 The folder this was distributed in is named "naruto land of fire sudoku 2", which is where the repository name comes from. There is no sudoku in it — the word appears nowhere in the source, and the world announces itself as ULTIMATE NARUTO GAME.
 
